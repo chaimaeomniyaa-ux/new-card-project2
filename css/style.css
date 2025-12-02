@@ -1,9 +1,9 @@
 .card {
     padding: 0px;
-    width: 300px;
+    width: 320px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    border-radius: 10px;
-    background-color: #562424;
+    border-radius: 18px;
+    background-color: #F5F5DC;
     text-align: center;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
@@ -18,8 +18,8 @@
 }
 /*botton*/
 .card button {
-    background-color: #ff6f61;
-    color: white;
+    background-color:rgb(225, 225, 228);
+    color: rgb(45, 33, 187);
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
